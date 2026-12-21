@@ -4,7 +4,7 @@
 # The builder uses the matching -dev tag, which has a shell and apt.
 ARG PYTHON_VERSION=3.13-debian13
 ARG PYTHON_BUILD_VERSION=${PYTHON_VERSION}-dev
-ARG UV_VERSION=0.13
+ARG UV_VERSION=0.14
 
 # ---- Stages ----
 FROM ghcr.io/astral-sh/uv:${UV_VERSION} AS uv
